@@ -11,11 +11,13 @@ Published to the Official MCP Registry (`registry.modelcontextprotocol.io`) — 
 | **Radar** — Live US App Store review & keyword intelligence | `build.hyperdrive/radar` | `https://appstoreradar.com/mcp` | [`hyperdrive-build/radar-mcp`](https://github.com/hyperdrive-build/radar-mcp) |
 | **OfflineTabTools** — 42 zero-upload calculators & file utilities | `build.hyperdrive/offlinetabtools` | `https://offlinetabtools.com/mcp` | [`hyperdrive-build/offlinetabtools-mcp`](https://github.com/hyperdrive-build/offlinetabtools-mcp) |
 | **Situation** — Live AI & tech news + extended-hours stock wire | `build.hyperdrive/situation` | `https://situationnews.com/mcp` | [`hyperdrive-build/situation-mcp`](https://github.com/hyperdrive-build/situation-mcp) |
+| **Lightspeak** — Offline Apple Silicon Mac voice dictation cleanup, `vocabulary.json` builder & benchmarks | `build.hyperdrive/lightspeak` | `https://lightspeak.dev/mcp` | [Official Registry](https://registry.modelcontextprotocol.io/v0/servers?search=build.hyperdrive/lightspeak) · [`/SKILL.md`](https://lightspeak.dev/SKILL.md) |
 
 ```bash
 claude mcp add --transport http radar https://appstoreradar.com/mcp
 claude mcp add --transport http offlinetabtools https://offlinetabtools.com/mcp
 claude mcp add --transport http situation https://situationnews.com/mcp
+claude mcp add --transport http lightspeak https://lightspeak.dev/mcp
 ```
 
 ## Zero-Install Local Stdio MCP Servers (`/cli.mjs` + `/SKILL.md`, Node.js >= 18, 0 deps)
@@ -51,7 +53,7 @@ brew install --cask deckcut lightspeak statements gloss ugcam cleartake
 - **[ClearTake](https://cleartakevideo.com/)** — Offline Apple Silicon auto-zoom screen recorder & demo video maker (one-time license).
 - **[Gloss](https://glosstranslate.com/)** — Local Apple Silicon translator & subtitle workflow app.
 - **[UGCam](https://getugcam.com/)** — Local Apple Silicon UGC ad hook studio + free browser [3-Hook A/B Tester](https://getugcam.com/tools/hook-ab-test/).
-- **[Lightspeak](https://lightspeak.dev/)** — 100% local Apple Silicon push-to-talk voice dictation powered by MLX.
+- **[Lightspeak](https://lightspeak.dev/)** — 100% local Apple Silicon push-to-talk voice dictation powered by MLX + free [Terminology Challenge](https://lightspeak.dev/tools/terminology-challenge) + Official MCP (`build.hyperdrive/lightspeak`).
 - **[Statements](https://statementspdf.com/)** — Zero-upload bank statement PDF to reconciled Excel, CSV & QuickBooks (`.qbo`) converter.
 
 ## Native iOS & Web Utilities

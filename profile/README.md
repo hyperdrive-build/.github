@@ -22,7 +22,7 @@ claude mcp add --transport http lightspeak https://lightspeak.dev/mcp
 
 ## Official Streamable HTTP MCP Catalog (`io.github.hyperdrive-build/*` — 33 Servers)
 
-All 33 zero-auth Streamable HTTP MCP servers below are live on the Official MCP Registry (`registry.modelcontextprotocol.io`) via GitHub OIDC (`hyperdrive-build/.github`):
+All 34 zero-auth Streamable HTTP MCP servers below are live on the Official MCP Registry (`registry.modelcontextprotocol.io`) via GitHub OIDC (`hyperdrive-build/.github`):
 
 | Server | Official Registry ID | Streamable HTTP Endpoint | Tools | Manifest |
 |---|---|---|---|---|
@@ -42,6 +42,7 @@ All 33 zero-auth Streamable HTTP MCP servers below are live on the Official MCP 
 | **HyperRun** — Fetch clean Markdown, map sites, and run batch structured web extraction at the edge via MCP. | `io.github.hyperdrive-build/hyperrun` | `https://hyperrun.dev/mcp` | 12 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/hyperrun) |
 | **LoopOS** — Query crash triage signals, extract structured web data, and monitor App Store complaints via MCP. | `io.github.hyperdrive-build/loopos` | `https://useloopos.com/mcp` | 10 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/loopos) |
 | **LoupeMark** — Verify antique silver hallmarks, look up date letters, and calculate eBay resale margins via MCP. | `io.github.hyperdrive-build/loupemark` | `https://loupemark.com/mcp` | 6 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/loupemark) |
+| **Miter** — Parse architectural/metric blueprint scales, calculate takeoff quantities, and audit bid revisions. | `io.github.hyperdrive-build/miter` | `https://miter.build/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/miter) |
 | **PackShot** — Audit product images against Amazon, Shopify, and marketplace photo rules in batch via MCP. | `io.github.hyperdrive-build/packshot` | `https://usepackshot.com/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/packshot) |
 | **PocketDicts** — Compute Korean pronunciation rules, Mandarin tone sandhi, and Japanese pitch accent via MCP. | `io.github.hyperdrive-build/pocketdicts` | `https://pocketdicts.com/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/pocketdicts) |
 | **Punchwalk** — Parse field punch-list notes, split items by construction trade, and audit closeout readiness. | `io.github.hyperdrive-build/punchwalk` | `https://getpunchwalk.com/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/punchwalk) |

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/miter",
+  "title": "Miter — Construction Takeoff & Bid-Revision Audit",
+  "description": "Parse architectural/metric blueprint scales, calculate takeoff quantities, and audit bid revisions.",
+  "version": "1.0.0",
+  "websiteUrl": "https://miter.build/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/miter"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://miter.build/mcp"
+    }
+  ]
+}

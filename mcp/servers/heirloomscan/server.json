@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/heirloomscan",
+  "title": "HeirloomScan — Archival Photo & C-41 Film",
+  "description": "Calculate archival scan DPI specs, diagnose print degradation, and compute C-41 negative recipes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://heirloomscan.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/heirloomscan"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://heirloomscan.com/mcp"
+    }
+  ]
+}

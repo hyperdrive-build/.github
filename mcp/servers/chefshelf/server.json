@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/chefshelf",
+  "title": "ChefShelf — Recipe Scaling & Grocery Lists",
+  "description": "Scale recipes with exact fractions, convert culinary units, and build merged grocery lists via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://chefshelf.app/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/chefshelf"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://chefshelf.app/mcp"
+    }
+  ]
+}

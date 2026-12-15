@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/vekla",
+  "title": "Vekla — iOS Silent Alarm & Sleep Cycle Planner",
+  "description": "Diagnose silent iOS alarms, compute optimal sleep cycles, and build rotating shift wake plans.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vekla.app/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/vekla"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vekla.app/mcp"
+    }
+  ]
+}

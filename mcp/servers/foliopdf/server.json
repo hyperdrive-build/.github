@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/foliopdf",
+  "title": "FolioPDF — PDF Structure & Book Scan Audit",
+  "description": "Audit PDF bytes, diagnose scan quality, and plan offline book digitization batches via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getfoliopdf.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/foliopdf"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getfoliopdf.com/mcp"
+    }
+  ]
+}

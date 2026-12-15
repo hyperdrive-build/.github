@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/tuck",
+  "title": "Tuck — Exact-MB Video Bitrate & Upload Limits",
+  "description": "Calculate exact target-MB video bitrates, check platform upload limits, and estimate savings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://tuckvideo.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/tuck"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tuckvideo.com/mcp"
+    }
+  ]
+}

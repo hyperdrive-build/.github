@@ -1,0 +1,81 @@
+name: Publish MCP Servers to Official Registry
+
+on:
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: "Optional single server slug to publish (leave empty for all)"
+        required: false
+        default: ""
+  push:
+    branches: ["main"]
+    paths:
+      - "mcp/servers/**/server.json"
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    permissions:
+      id-token: write
+      contents: read
+    env:
+      MCP_PUBLISHER_VERSION: v1.8.33
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install cosign
+        uses: sigstore/cosign-installer@v3.8.1
+
+      - name: Download and verify mcp-publisher
+        run: |
+          set -euo pipefail
+          os="$(uname -s | tr '[:upper:]' '[:lower:]')"
+          arch="$(uname -m | sed 's/x86_64/amd64/;s/aarch64/arm64/')"
+          archive="mcp-publisher_${os}_${arch}.tar.gz"
+          base_url="https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}"
+          curl --fail --location --silent --show-error --output "$archive" "$base_url/$archive"
+          curl --fail --location --silent --show-error --output "$archive.sigstore.json" "$base_url/$archive.sigstore.json"
+          cosign verify-blob \
+            --bundle "$archive.sigstore.json" \
+            --certificate-identity "https://github.com/modelcontextprotocol/registry/.github/workflows/release.yml@refs/tags/${MCP_PUBLISHER_VERSION}" \
+            --certificate-oidc-issuer "https://token.actions.githubusercontent.com" \
+            "$archive"
+          tar xzf "$archive" mcp-publisher
+          chmod +x ./mcp-publisher
+          rm -f "$archive" "$archive.sigstore.json"
+
+      - name: Authenticate via GitHub OIDC
+        run: ./mcp-publisher login github-oidc
+
+      - name: Publish server.json manifests
+        run: |
+          set -euo pipefail
+          FILTER="${{ inputs.slug }}"
+          PUBLISHED=0
+          SKIPPED=0
+          FAILED=0
+          for f in mcp/servers/*/server.json; do
+            slug="$(basename "$(dirname "$f")")"
+            if [ -n "$FILTER" ] && [ "$slug" != "$FILTER" ]; then
+              continue
+            fi
+            echo "=== Publishing $slug ($f) ==="
+            set +e
+            OUT="$(./mcp-publisher publish "$f" 2>&1)"
+            RC=$?
+            set -e
+            echo "$OUT"
+            if [ $RC -eq 0 ]; then
+              PUBLISHED=$((PUBLISHED + 1))
+            elif echo "$OUT" | grep -qiE "already exists|duplicate version|version.*exists|409"; then
+              SKIPPED=$((SKIPPED + 1))
+            else
+              FAILED=$((FAILED + 1))
+            fi
+          done
+          echo "SUMMARY: published=$PUBLISHED skipped=$SKIPPED failed=$FAILED"
+          if [ "$FAILED" -gt 0 ]; then
+            exit 1
+          fi

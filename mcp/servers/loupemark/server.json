@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/loupemark",
+  "title": "LoupeMark — Antique Silver Hallmarks & Flips",
+  "description": "Verify antique silver hallmarks, look up date letters, and calculate eBay resale margins via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://loupemark.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/loupemark"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://loupemark.com/mcp"
+    }
+  ]
+}

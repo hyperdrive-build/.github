@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/voica",
+  "title": "Voica — Academic PDF & arXiv Clean Flow",
+  "description": "Clean academic PDFs and arXiv papers for narration with deterministic pronunciation rules via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getvoica.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/voica"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getvoica.com/mcp"
+    }
+  ]
+}

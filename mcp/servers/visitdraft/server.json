@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/visitdraft",
+  "title": "VisitDraft — Clinical Note & Vet Safety Check",
+  "description": "Verify clinical documentation completeness, run clinical QA challenges, and check vet drug safety.",
+  "version": "1.0.0",
+  "websiteUrl": "https://visitdraft.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/visitdraft"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://visitdraft.com/mcp"
+    }
+  ]
+}

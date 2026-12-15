@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/cutstudio",
+  "title": "CutStudio — Transcript Cuts & NLE Timelines",
+  "description": "Analyze video transcripts for cuts, generate NLE timelines, and remap post-cut subtitles via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getcutstudio.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/cutstudio"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getcutstudio.com/mcp"
+    }
+  ]
+}

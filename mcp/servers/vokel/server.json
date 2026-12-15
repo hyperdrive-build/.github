@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/vokel",
+  "title": "Vokel — Subtitle Converter & Short-Form Wrap",
+  "description": "Convert SRT/VTT/ASS subtitles, shift timestamps, and rewrap short-form captions for 9:16 video.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getvokel.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/vokel"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getvokel.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/ugcam",
+  "title": "UGCam — UGC Ad Hook Matrix & Safe Zones",
+  "description": "Generate UGC video ad hook matrices, critique opening lines, and validate 9:16 safe zones via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getugcam.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/ugcam"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getugcam.com/mcp"
+    }
+  ]
+}

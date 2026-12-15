@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/filed",
+  "title": "Filed — Receipt CSV & Schedule C Tax Audit",
+  "description": "Reconcile statement CSVs, classify IRS Schedule C expenses, and estimate 1099 tax deductions.",
+  "version": "1.0.0",
+  "websiteUrl": "https://filedscanner.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/filed"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://filedscanner.com/mcp"
+    }
+  ]
+}

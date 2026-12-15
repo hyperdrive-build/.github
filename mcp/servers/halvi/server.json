@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/halvi",
+  "title": "Halvi — 35mm Film Stock & Camera Recipes",
+  "description": "Browse 35mm film stocks, get lighting-matched recommendations, and build shareable film recipes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://halvicam.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/halvi"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://halvicam.com/mcp"
+    }
+  ]
+}

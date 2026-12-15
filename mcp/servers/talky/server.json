@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/talky",
+  "title": "Talky — Mandarin, Japanese & Pronunciation MCP",
+  "description": "Check Mandarin tones, Japanese pitch accent, and generate spoken language curveball drills via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://talkyvoice.com/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/talky"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://talkyvoice.com/mcp"
+    }
+  ]
+}

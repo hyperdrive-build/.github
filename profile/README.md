@@ -2,7 +2,7 @@
 
 Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for speed, privacy, and deterministic accuracy — **[hyperdrive.build](https://hyperdrive.build/)**.
 
-## Agent Skills (`skills.sh` — 44 Installable Skills)
+## Agent Skills (`skills.sh` — 45 Installable Skills)
 
 Install any Hyperdrive skill into Claude Code, Codex, Cursor, OpenCode, or 75+ agents in one command:
 
@@ -32,9 +32,9 @@ claude mcp add --transport http situation https://situationnews.com/mcp
 claude mcp add --transport http lightspeak https://lightspeak.dev/mcp
 ```
 
-## Official Streamable HTTP MCP Catalog (`io.github.hyperdrive-build/*` — 34 Servers)
+## Official Streamable HTTP MCP Catalog (`io.github.hyperdrive-build/*` — 35 Servers)
 
-All 34 zero-auth Streamable HTTP MCP servers below are live on the Official MCP Registry (`registry.modelcontextprotocol.io`) via GitHub OIDC (`hyperdrive-build/.github`):
+All 35 zero-auth Streamable HTTP MCP servers below are live on the Official MCP Registry (`registry.modelcontextprotocol.io`) via GitHub OIDC (`hyperdrive-build/.github`):
 
 | Server | Official Registry ID | Streamable HTTP Endpoint | Tools | Manifest |
 |---|---|---|---|---|
@@ -65,7 +65,8 @@ All 34 zero-auth Streamable HTTP MCP servers below are live on the Official MCP 
 | **StagePro** — Generate California AB-723 disclosures, compute ANSI Z765 GLA, and create DXF floorplans via MCP. | `io.github.hyperdrive-build/stagepro` | `https://stageproapp.com/mcp` | 6 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/stagepro) |
 | **Talky** — Check Mandarin tones, Japanese pitch accent, and generate spoken language curveball drills via MCP. | `io.github.hyperdrive-build/talky` | `https://talkyvoice.com/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/talky) |
 | **Tuck** — Calculate exact target-MB video bitrates, check platform upload limits, and estimate savings. | `io.github.hyperdrive-build/tuck` | `https://tuckvideo.com/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/tuck) |
-| **UGCam** — Generate UGC video ad hook matrices, critique opening lines, and validate 9:16 safe zones via MCP. | `io.github.hyperdrive-build/ugcam` | `https://getugcam.com/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/ugcam) |
+| **UGCam** — Generate UGC video ad hook matrices, critique opening lines, and validate 9:16 safe zones via MCP. | `io.github.hyperdrive-build/ugcam` | `https://getugcam.com/mcp` | 6 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/ugcam) |
+| **UGCam Slides** — Generate 1080x1920 TikTok & Reels photo carousels, score silent hooks, and check safe zones via MCP. | `io.github.hyperdrive-build/ugcam-slides` | `https://getugcam.com/mcp` | 6 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/ugcam-slides) |
 | **Vekla** — Diagnose silent iOS alarms, compute optimal sleep cycles, and build rotating shift wake plans. | `io.github.hyperdrive-build/vekla` | `https://vekla.app/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/vekla) |
 | **VisitDraft** — Verify clinical documentation completeness, run clinical QA challenges, and check vet drug safety. | `io.github.hyperdrive-build/visitdraft` | `https://visitdraft.com/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/visitdraft) |
 | **Voica** — Clean academic PDFs and arXiv papers for narration with deterministic pronunciation rules via MCP. | `io.github.hyperdrive-build/voica` | `https://getvoica.com/mcp` | 6 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/voica) |

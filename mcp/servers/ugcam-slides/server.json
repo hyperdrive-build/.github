@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hyperdrive-build/ugcam-slides",
+  "title": "UGCam Slides — TikTok & Reels Photo Carousel Studio MCP",
+  "description": "Generate 1080x1920 TikTok & Reels photo carousels, score silent hooks, and check safe zones via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getugcam.com/slides/",
+  "repository": {
+    "url": "https://github.com/hyperdrive-build/.github",
+    "source": "github",
+    "subfolder": "mcp/servers/ugcam-slides"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getugcam.com/mcp"
+    }
+  ]
+}

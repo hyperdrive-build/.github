@@ -1,6 +1,6 @@
 # Hyperdrive
 
-[![UGCam Slides · npx ugcam-slides](https://img.shields.io/badge/UGCam%20Slides-npx%20ugcam--slides-111111?style=flat&logo=tiktok&logoColor=white)](https://getugcam.com/slides/?utm_source=github&utm_medium=readme_badge&utm_campaign=ugcam_slides) [![Official MCP Registry · 39 Servers](https://img.shields.io/badge/Official%20MCP%20Registry-39%20Live%20Servers-0f766e?style=flat)](https://registry.modelcontextprotocol.io/v0/servers?search=hyperdrive-build) [![skills.sh · 45 Agent Skills](https://img.shields.io/badge/skills.sh-45%20Agent%20Skills-1d4ed8?style=flat)](https://github.com/hyperdrive-build/.github#agent-skills-skillssh--45-installable-skills)
+[![UGCam Slides · npx ugcam-slides](https://img.shields.io/badge/UGCam%20Slides-npx%20ugcam--slides-111111?style=flat&logo=tiktok&logoColor=white)](https://getugcam.com/slides/?utm_source=github&utm_medium=readme_badge&utm_campaign=ugcam_slides) [![Official MCP Registry · 39 Servers](https://img.shields.io/badge/Official%20MCP%20Registry-39%20Live%20Servers-0f766e?style=flat)](https://registry.modelcontextprotocol.io/v0/servers?search=hyperdrive-build) [![skills.sh · 45 Agent Skills](https://img.shields.io/badge/skills.sh-46%20Agent%20Skills-1d4ed8?style=flat)](https://github.com/hyperdrive-build/.github#agent-skills-skillssh--46-installable-skills)
 
 ## Featured Launch: UGCam Slides (`npx ugcam-slides`)
 
@@ -14,12 +14,14 @@ npx skills add hyperdrive-build/.github --skill ugcam-slides
 
 Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for speed, privacy, and deterministic accuracy — **[hyperdrive.build](https://hyperdrive.build/)**.
 
-## Agent Skills (`skills.sh` — 45 Installable Skills)
+## Agent Skills (`skills.sh` — 46 Installable Skills)
 
 Install any Hyperdrive skill into Claude Code, Codex, Cursor, OpenCode, or 75+ agents in one command:
 
 ```bash
 npx skills add hyperdrive-build/.github
+# Recommended one-install umbrella DevTools stack:
+npx skills add hyperdrive-build/.github --skill hyperdrive-devtools
 # Or install a single skill:
 npx skills add hyperdrive-build/.github --skill radar
 npx skills add hyperdrive-build/.github --skill ugcam

@@ -1,5 +1,17 @@
 # Hyperdrive
 
+[![UGCam Slides · npx ugcam-slides](https://img.shields.io/badge/UGCam%20Slides-npx%20ugcam--slides-111111?style=flat&logo=tiktok&logoColor=white)](https://getugcam.com/slides/?utm_source=github&utm_medium=readme_badge&utm_campaign=ugcam_slides) [![Official MCP Registry · 39 Servers](https://img.shields.io/badge/Official%20MCP%20Registry-39%20Live%20Servers-0f766e?style=flat)](https://registry.modelcontextprotocol.io/v0/servers?search=hyperdrive-build) [![skills.sh · 45 Agent Skills](https://img.shields.io/badge/skills.sh-45%20Agent%20Skills-1d4ed8?style=flat)](https://github.com/hyperdrive-build/.github#agent-skills-skillssh--45-installable-skills)
+
+## Featured Launch: UGCam Slides (`npx ugcam-slides`)
+
+Turn a product pitch or App Store URL into 1080×1920 photo carousels for TikTok Photo Mode & Instagram Reels locally — free browser studio at **[getugcam.com/slides/](https://getugcam.com/slides/?utm_source=github&utm_medium=org_profile&utm_campaign=ugcam_slides)**, zero-auth Streamable HTTP MCP (`io.github.hyperdrive-build/ugcam-slides`), or local stdio MCP:
+
+```bash
+claude mcp add --transport http ugcam-slides https://getugcam.com/mcp
+npx -y ugcam-slides mcp
+npx skills add hyperdrive-build/.github --skill ugcam-slides
+```
+
 Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for speed, privacy, and deterministic accuracy — **[hyperdrive.build](https://hyperdrive.build/)**.
 
 ## Agent Skills (`skills.sh` — 45 Installable Skills)

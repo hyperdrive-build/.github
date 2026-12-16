@@ -2,7 +2,7 @@
 
 Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for speed, privacy, and deterministic accuracy — **[hyperdrive.build](https://hyperdrive.build/)**.
 
-## Agent Skills (`skills.sh` — 20 Installable Skills)
+## Agent Skills (`skills.sh` — 44 Installable Skills)
 
 Install any Hyperdrive skill into Claude Code, Codex, Cursor, OpenCode, or 75+ agents in one command:
 
@@ -32,7 +32,7 @@ claude mcp add --transport http situation https://situationnews.com/mcp
 claude mcp add --transport http lightspeak https://lightspeak.dev/mcp
 ```
 
-## Official Streamable HTTP MCP Catalog (`io.github.hyperdrive-build/*` — 33 Servers)
+## Official Streamable HTTP MCP Catalog (`io.github.hyperdrive-build/*` — 34 Servers)
 
 All 34 zero-auth Streamable HTTP MCP servers below are live on the Official MCP Registry (`registry.modelcontextprotocol.io`) via GitHub OIDC (`hyperdrive-build/.github`):
 

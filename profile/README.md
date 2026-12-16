@@ -2,6 +2,18 @@
 
 Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for speed, privacy, and deterministic accuracy — **[hyperdrive.build](https://hyperdrive.build/)**.
 
+## Agent Skills (`skills.sh` — 20 Installable Skills)
+
+Install any Hyperdrive skill into Claude Code, Codex, Cursor, OpenCode, or 75+ agents in one command:
+
+```bash
+npx skills add hyperdrive-build/.github
+# Or install a single skill:
+npx skills add hyperdrive-build/.github --skill radar
+npx skills add hyperdrive-build/.github --skill ugcam
+npx skills add hyperdrive-build/.github --skill offlinetabtools
+```
+
 ## Official Streamable HTTP MCP Servers (`build.hyperdrive/*`)
 
 Published to the Official MCP Registry (`registry.modelcontextprotocol.io`) — connect with zero installation:

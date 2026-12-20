@@ -110,6 +110,22 @@ All 15 servers below run locally over stdio JSON-RPC 2.0 with zero uploads and z
 | 14 | **UGCam** | [`getugcam.com/SKILL.md`](https://getugcam.com/SKILL.md) | `https://getugcam.com/cli.mjs` | 15-variant UGC ad hooks & 3-hook A/B links |
 | 15 | **Deckcut** | [`deckcut.com/SKILL.md`](https://deckcut.com/SKILL.md) | `https://deckcut.com/cli.mjs` | Multi-cam FCPXML/Premiere cut doctor & SRT trimmer (5-tool MCP) |
 
+## Free Offline Browser Calculators & Interactive Tools (Zero Login)
+
+All 22 tools below run client-side in your browser with zero uploads and zero account sign-up:
+
+| Category | Tool | What It Computes |
+|---|---|---|
+| **PDF & Docs** | [Compress PDF Under 2 MB](https://offlinetabtools.com/tools/compress-pdf-under-2mb-offline) · [Sign PDF Offline](https://offlinetabtools.com/tools/sign-pdf-offline) | Local in-browser PDF compression & signature stamping (`offlinetabtools.com`) |
+| **2026 Tax & Mileage** | [2026 IRS Split-Rate Mileage Calculator](https://waymile.app/tools/2026-mileage-tax-deduction-calculator/) · [Reimbursement vs Car Allowance](https://waymile.app/tools/mileage-reimbursement-vs-car-allowance-calculator-2026/) | Notice 2026-10 H1 (72.5¢) / Announcement 2026-11 H2 (76.0¢) split deduction math |
+| **Video & Audio** | [9:16 Safe-Zone Wireframe](https://getcutstudio.com/tools/vertical-video-safe-zone-calculator/) · [Caption CPS & Line-Wrap](https://getcutstudio.com/tools/auto-caption-reading-speed-cps-line-wrap-calculator/) · [Podcast Loudness & Multicam Storage](https://deckcut.com/tools/podcast-loudness-multicam-storage-calculator/) · [Demo Video LUFS Leveling](https://cleartakevideo.com/guides/product-demo-video-loudness-lufs-audio-leveling-calculator/) | Reels/TikTok/Shorts UI overlays, subtitle reading speed, ProRes/HEVC & LUFS budgets |
+| **Real Estate & Spaces** | [MLS Photo Compliance Checker](https://stageproapp.com/tools/mls-photo-size-compliance-checker/) · [ANSI Z765 GLA & $/sq ft Calculator](https://stageproapp.com/guides/mls-price-per-square-foot-ansi-z765-gla-impact-calculator-2026/) · [Paint, Flooring & Tile Waste Calculator](https://getroomscale.com/guides/paint-flooring-tile-material-waste-calculator-2026/) | MLS pixel/aspect validation, Fannie Mae ANSI Z765 GLA, net wall gallons & 10%–20% waste |
+| **Clinical & Compliance** | [2026 CPT E/M Time vs MDM Calculator](https://visitdraft.com/guides/cpt-em-time-vs-mdm-billing-calculator-2026/) · [51-State Patient Recording Consent Finder](https://visitdraft.com/guides/patient-recording-consent-states-2026/) | AMA/CMS 99202–99215 wRVU coding & state-by-state clinical recording consent rules |
+| **Marine & Navigation** | [Tide Rule of Twelfths Calculator](https://chartzero.app/tools/tide-rule-of-twelfths-calculator/) · [Course-to-Steer Current Triangle](https://chartzero.app/tools/course-to-steer-current-calculator/) | Tidal height interpolation & live SVG vector current-drift solver |
+| **Film & Photography** | [35mm Film Cost Calculator](https://halvicam.com/tools/35mm-film-cost-calculator/) · [Sunny 16 Exposure Calculator](https://halvicam.com/tools/sunny-16-exposure-calculator/) | Roll + lab/scan break-even math & daylight exposure reciprocity |
+| **Precious Metals & Antiques** | [Gold Karat Hallmark & Melt Calculator](https://loupemark.com/gold-karat-hallmark-calculator/) · [Weighted Sterling Silver Calculator](https://loupemark.com/weighted-sterling-silver-value-calculator/) | Exact BigInt troy g/dwt/ozt 9K–24K gold & 7%–15% weighted sterling foil melt payout |
+| **Golf & Baking & Remote Mac** | [2026 USGA WHS Course Handicap](https://getswinglab.com/guides/golf-handicap-index-course-handicap-calculator-2026/) · [Sourdough Baker's % & Hydration](https://chefshelf.app/guides/sourdough-bakers-percentage-hydration-yeast-converter-2026/) · [VNC Latency & Bandwidth](https://screenviewapp.com/tools/vnc-latency-bandwidth-calculator/) | USGA WHS 18/9-hole handicap, sourdough hydration/yeast scaling, remote Mac bitrate |
+
 ## Native Apple Silicon Apps (Homebrew Tap)
 
 ```bash

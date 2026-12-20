@@ -112,14 +112,14 @@ All 15 servers below run locally over stdio JSON-RPC 2.0 with zero uploads and z
 
 ## Free Offline Browser Calculators & Interactive Tools (Zero Login)
 
-All 30 tools below run directly in your browser with zero account sign-up:
+All 31 tools below run directly in your browser with zero account sign-up:
 
 | Category | Tool | What It Computes |
 |---|---|---|
 | **App Store ASO** | [App Store Keyword Popularity & 100-Char Packer](https://appstoreradar.com/tools/keyword-packer/) | Search 8,171 official US Apple Search Ads popularity scores & pack Apple's 100-char keyword field with zero wasted bytes (`appstoreradar.com`) |
 | **Sleep & Alarms** | [Sleep Cycle Alarm Calculator](https://vekla.app/tools/sleep-alarm-calculator/) · [iOS Silent Alarm Diagnostic Check](https://vekla.app/tools/alarm-check/) · [Rotating Shift & Night-Shift Alarm Planner](https://vekla.app/tools/shift-rotation-alarm-planner/) | 90-minute sleep cycles, iPhone silent-alarm diagnostics & 14-day 3×12 / Panama `.ics` shift planner (`vekla.app`) |
 | **Audio & Languages** | [PDF-to-Clean-Audio Prep](https://getvoica.com/tools/pdf-to-clean-audio/) · [CJK Pronunciation & Pitch Accent Checker](https://pocketdicts.com/tools/pronunciation/) | Strip academic PDF headers/citations for narration (`getvoica.com`) & check Korean/Mandarin/Japanese pronunciation rules (`pocketdicts.com`) |
-| **AI & Tech Markets** | [Live NVDA & Tech Stock Wire](https://situationnews.com/stocks/nvda) · [AI & Tech Change Digest](https://situationnews.com/digest) | Extended-hours quotes for core AI/chip tickers & zero-politics lab/tech wire (`situationnews.com`) |
+| **AI & Tech Markets** | [Live NVDA & Tech Stock Wire](https://situationnews.com/stocks/nvda) · [AI & Tech Change Digest](https://situationnews.com/digest) · [After-Hours Stock & Earnings Move Calculator](https://situationnews.com/tools/after-hours-move-calculator/) | Extended-hours quotes, zero-politics lab wire & pre-market/after-hours gap P&L + implied move math (`situationnews.com`) |
 | **PDF & Docs** | [Compress PDF Under 2 MB](https://offlinetabtools.com/tools/compress-pdf-under-2mb-offline) · [Sign PDF Offline](https://offlinetabtools.com/tools/sign-pdf-offline) | Local in-browser PDF compression & signature stamping (`offlinetabtools.com`) |
 | **2026 Tax & Mileage** | [2026 IRS Split-Rate Mileage Calculator](https://waymile.app/tools/2026-mileage-tax-deduction-calculator/) · [Reimbursement vs Car Allowance](https://waymile.app/tools/mileage-reimbursement-vs-car-allowance-calculator-2026/) | Notice 2026-10 H1 (72.5¢) / Announcement 2026-11 H2 (76.0¢) split deduction math |
 | **Video & Audio** | [9:16 Safe-Zone Wireframe](https://getcutstudio.com/tools/vertical-video-safe-zone-calculator/) · [Caption CPS & Line-Wrap](https://getcutstudio.com/tools/auto-caption-reading-speed-cps-line-wrap-calculator/) · [Podcast Loudness & Multicam Storage](https://deckcut.com/tools/podcast-loudness-multicam-storage-calculator/) · [Demo Video LUFS Leveling](https://cleartakevideo.com/guides/product-demo-video-loudness-lufs-audio-leveling-calculator/) | Reels/TikTok/Shorts UI overlays, subtitle reading speed, ProRes/HEVC & LUFS budgets |

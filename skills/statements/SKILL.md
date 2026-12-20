@@ -62,6 +62,7 @@ claude mcp add statements-csv -- node statements-cli.mjs --mcp
 - 1-click sample: click **Try sample Chase PDF** in the hero dropzone (or open `https://statementspdf.com/?sample=1`) to inspect a real 58-row penny-exact extraction immediately.
 
 ## Free Local Browser Tools (No Sign-up, Zero Upload)
+- [Free CSV to QBO Converter (QuickBooks Web Connect)](https://statementspdf.com/tools/csv-to-qbo/) — converts Barclays UK, Chase US, Amex, or any bank CSV into OFX 1.02 `.qbo` locally with selectable `INTU.BID`, duplicate-safe `FITID` generation, CP1252 encoding, and live SGML preview.
 - [Bank Statement Reconciliation & Missing-Row Checker](https://statementspdf.com/tools/bank-statement-reconciliation-checker/) — checks `Opening + Credits − Debits == Closing` row-by-row in integer cents, pinpoints missing rows, detects flipped signs (÷2) and transpositions (÷9), and exports a clean QBO CSV locally.
 - [QuickBooks CSV Formatter & Validator](https://statementspdf.com/tools/quickbooks-csv-validator/) — auto-detects 3-col vs 4-col CSVs, fixes dates, strips `$`/commas/blank rows, escapes formula injections.
 - [Fix QuickBooks Online PDF Upload Not Working](https://statementspdf.com/fixes/quickbooks-online-pdf-upload-not-working/) — local PDF-to-`.qbo`/CSV rescue when QBO's native PDF importer fails, stalls on scans, or drops rows.

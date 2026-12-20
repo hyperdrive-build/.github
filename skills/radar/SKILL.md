@@ -52,11 +52,12 @@ The same file is a terminal command when given one: `node ~/.local/share/radar-m
 
 ## Live Data Reports & Free Tools
 
+- https://appstoreradar.com/tools/keyword-packer/ — Free ($0, zero-login) App Store Keyword Popularity & 100-Char Packer backed by 8,171 official US Apple Search Ads terms across 16 App Store categories; strips Title/Subtitle duplicates and packs Apple's 100-byte keyword field by character density.
 - https://appstoreradar.com/reports/app-store-review-analyzer-2026 — Paste ANY iOS App Store URL, App ID, or app name (all 2M+ US iOS apps, shareable `?app=<id>`) for a live 100-review 1–2★ complaint audit + GitHub/Linear Release Test exporter.
 - https://appstoreradar.com/reports/app-store-keyword-difficulty-checker-2026 — Interactive US App Store keyword popularity, Apple Ads score, difficulty & Thin-SERP checker (1,087 keywords).
 - https://appstoreradar.com/reports/app-store-subscription-fatigue-2026 — High-volume US iOS apps facing subscription, paywall, and billing backlash (live DB counts & category filter).
 - https://appstoreradar.com/reports/low-competition-ios-niches-2026 — Vetted indie-founder US App Store niches ranked by demand, weak #2–#5 slots, and lifetime-unlock gaps.
-- https://appstoreradar.com/reports/aso-tool-alternatives-pricing-2026 — Honest 2026 indie ASO pricing comparison & 3-yr TCO calculator (Radar $9.80 one-time vs Astro, Appfigures, AppTweak & Sensor Tower).
+- https://appstoreradar.com/reports/aso-tool-alternatives-pricing-2026 — Honest 2026 indie ASO pricing comparison & 3-yr TCO calculator (Radar $49 one-time vs Astro, Appfigures, AppTweak & Sensor Tower).
 - https://appstoreradar.com/playground — Live interactive 9-tool MCP Playground (also rendered when opening `https://appstoreradar.com/mcp` in a browser), including `check_app_preflight` (ASO 30/30/100 lint, live public HTTPS Privacy/Support/Terms URL checks, Guideline 5.1.1(v) in-app deletion guard, and ready-to-paste Guideline 2.1 App Review Notes).
 - https://appstoreradar.com/reports/app-store-breaking-movers-2026 — Live 7-day longitudinal breaking App Store meltdown spikes & IAP price hikes (RSS: `https://appstoreradar.com/feed/movers.xml`).
 - `GET https://appstoreradar.com/api/live-scan?q=<url|id|name>` — JSON lookup for Radar's indexed apps (instant edge-cached `AppDossier`).

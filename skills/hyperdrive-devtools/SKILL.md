@@ -30,9 +30,10 @@ Connect any server below in one command — every endpoint speaks Streamable HTT
 | **Roomier** | Decode macOS System Data, Xcode DerivedData & Docker/Homebrew cache bloat | `https://useroomier.com/SKILL.md` | — |
 | **Statements** | Local PDF bank statement to reconciled Excel/CSV/QBO converter | `https://statementspdf.com/SKILL.md` | — |
 
-<!-- HYPERDRIVE_PRESHIP_SUITE_START -->
-<!-- Auto-populated by fire-ready-devtools.mjs as each pre-ship DevTool (ShipCheck, VisionGate, TokenLens, SkillGuard, CitePulse, BurnFence, InboxGate, NoticeGate) promotes live on *.hyperdrive.build -->
-<!-- HYPERDRIVE_PRESHIP_SUITE_END -->
+## Free Zero-Login Browser Tools
+
+- **App Store Keyword Popularity & 100-Char Packer:** `https://appstoreradar.com/tools/keyword-packer/` — Search 8,171 official US Apple Search Ads terms & pack Apple's 100-byte keyword field locally.
+- **Offline PDF Compression & Signing:** `https://offlinetabtools.com/tools/compress-pdf-under-2mb-offline` · `https://offlinetabtools.com/tools/sign-pdf-offline` — Zero-upload in-browser PDF tools.
 
 ## Quick Connect (Claude Code)
 

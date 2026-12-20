@@ -2,6 +2,21 @@
 
 [![UGCam Slides · npx ugcam-slides](https://img.shields.io/badge/UGCam%20Slides-npx%20ugcam--slides-111111?style=flat&logo=tiktok&logoColor=white)](https://getugcam.com/slides/?utm_source=github&utm_medium=readme_badge&utm_campaign=ugcam_slides) [![Official MCP Registry · 39 Servers](https://img.shields.io/badge/Official%20MCP%20Registry-39%20Live%20Servers-0f766e?style=flat)](https://registry.modelcontextprotocol.io/v0/servers?search=hyperdrive-build) [![skills.sh · 46 Agent Skills](https://img.shields.io/badge/skills.sh-46%20Agent%20Skills-1d4ed8?style=flat)](https://github.com/hyperdrive-build/.github#agent-skills-skillssh--46-installable-skills)
 
+Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for speed, privacy, and deterministic accuracy — **[hyperdrive.build](https://hyperdrive.build/)**.
+
+## Flagship Products (Local-First Core Suite)
+
+| Product | Category | Live Free Tool / Workflow |
+|---|---|---|
+| **[FolioPDF](https://getfoliopdf.com/)** | Offline Book & Document PDF Scanner (iOS) | [Flatten Book Page Tool](https://getfoliopdf.com/tools/flatten-book-page/) · [Offline PDF Form Signing](https://getfoliopdf.com/workflows/offline-pdf-form-signing/) |
+| **[Voica](https://getvoica.com/)** | Offline Studio-Voice PDF, Book & EPUB Reader (iOS) | [PDF-to-Clean-Audio Prep](https://getvoica.com/tools/pdf-to-clean-audio/) |
+| **[Statements](https://statementspdf.com/)** | Zero-Upload Bank Statement PDF to Excel, CSV & QBO (Mac/Web) | [Bank Statement to QuickBooks Guide](https://statementspdf.com/bank-statement-to-quickbooks/) · `brew install --cask hyperdrive-build/tap/statements` |
+| **[Miter](https://miter.build/)** | Offline Blueprint PDF Takeoff, Scale & BOM (Mac/iPad) | [Miter vs STACK Takeoff](https://miter.build/compare/miter-vs-stack-ct/) · [Electrical Takeoff](https://miter.build/trades/electrical-takeoff/) |
+| **[Deckcut](https://deckcut.com/)** | Offline Multi-Cam Podcast Switcher & 9:16 Clipper (Mac) | [Multi-Cam Cut Doctor](https://deckcut.com/tools/multicam-cut-doctor/) · [Podcast Loudness & Storage Calculator](https://deckcut.com/tools/podcast-loudness-multicam-storage-calculator/) |
+| **[VisitDraft](https://visitdraft.com/)** | Offline Clinical SOAP, DAP & BIRP Scribe (iOS/Mac) | [2026 CPT E/M Time vs MDM Calculator](https://visitdraft.com/guides/cpt-em-time-vs-mdm-billing-calculator-2026/) |
+| **[BidVoice](https://bidvoice.app/)** | Voice Estimates & Invoices for Field Contractors (iOS) | [Contractor Markup vs Margin Calculator](https://bidvoice.app/markup-margin-calculator/) |
+| **[Punchwalk](https://getpunchwalk.com/)** | Photo Punch Lists & Sign-Off PDF Reports (iOS) | [Punch-List PDF Generator](https://getpunchwalk.com/tools/punch-list-pdf-generator/) |
+
 ## Featured Launch: UGCam Slides (`npx ugcam-slides`)
 
 Turn a product pitch or App Store URL into 1080×1920 photo carousels for TikTok Photo Mode & Instagram Reels locally — free browser studio at **[getugcam.com/slides/](https://getugcam.com/slides/?utm_source=github&utm_medium=org_profile&utm_campaign=ugcam_slides)**, zero-auth Streamable HTTP MCP (`io.github.hyperdrive-build/ugcam-slides`), or local stdio MCP:
@@ -11,8 +26,6 @@ claude mcp add --transport http ugcam-slides https://getugcam.com/mcp
 npx -y ugcam-slides mcp
 npx skills add hyperdrive-build/.github --skill ugcam-slides
 ```
-
-Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for speed, privacy, and deterministic accuracy — **[hyperdrive.build](https://hyperdrive.build/)**.
 
 ## Agent Skills (`skills.sh` — 46 Installable Skills)
 
@@ -112,15 +125,16 @@ All 15 servers below run locally over stdio JSON-RPC 2.0 with zero uploads and z
 
 ## Free Offline Browser Calculators & Interactive Tools (Zero Login)
 
-All 31 tools below run directly in your browser with zero account sign-up:
+All 34 tools below run directly in your browser with zero account sign-up:
 
 | Category | Tool | What It Computes |
 |---|---|---|
 | **App Store ASO** | [App Store Keyword Popularity & 100-Char Packer](https://appstoreradar.com/tools/keyword-packer/) | Search 8,171 official US Apple Search Ads popularity scores & pack Apple's 100-char keyword field with zero wasted bytes (`appstoreradar.com`) |
+| **Field Trades & Construction** | [Contractor Markup vs Margin Calculator](https://bidvoice.app/markup-margin-calculator/) · [Punch-List PDF Generator](https://getpunchwalk.com/tools/punch-list-pdf-generator/) | Job-costing markup/margin & hourly rate math (`bidvoice.app`) + field photo punch-list PDF export (`getpunchwalk.com`) |
 | **Sleep & Alarms** | [Sleep Cycle Alarm Calculator](https://vekla.app/tools/sleep-alarm-calculator/) · [iOS Silent Alarm Diagnostic Check](https://vekla.app/tools/alarm-check/) · [Rotating Shift & Night-Shift Alarm Planner](https://vekla.app/tools/shift-rotation-alarm-planner/) | 90-minute sleep cycles, iPhone silent-alarm diagnostics & 14-day 3×12 / Panama `.ics` shift planner (`vekla.app`) |
 | **Audio & Languages** | [PDF-to-Clean-Audio Prep](https://getvoica.com/tools/pdf-to-clean-audio/) · [US English Pronunciation & Silent Letters Checker](https://pocketdicts.com/tools/pronunciation/) | Strip academic PDF headers/citations for narration (`getvoica.com`) & check US English silent letters, IPA & stress shifts (`pocketdicts.com`) |
 | **AI & Tech Markets** | [Live NVDA & Tech Stock Wire](https://situationnews.com/stocks/nvda) · [AI & Tech Change Digest](https://situationnews.com/digest) · [After-Hours Stock & Earnings Move Calculator](https://situationnews.com/tools/after-hours-move-calculator/) | Extended-hours quotes, zero-politics lab wire & pre-market/after-hours gap P&L + implied move math (`situationnews.com`) |
-| **PDF & Docs** | [Compress PDF Under 2 MB](https://offlinetabtools.com/tools/compress-pdf-under-2mb-offline) · [Sign PDF Offline](https://offlinetabtools.com/tools/sign-pdf-offline) | Local in-browser PDF compression & signature stamping (`offlinetabtools.com`) |
+| **PDF & Docs** | [Flatten Book Page Tool](https://getfoliopdf.com/tools/flatten-book-page/) · [Compress PDF Under 2 MB](https://offlinetabtools.com/tools/compress-pdf-under-2mb-offline) · [Sign PDF Offline](https://offlinetabtools.com/tools/sign-pdf-offline) | Book-page dewarping (`getfoliopdf.com`) + local in-browser PDF compression & signature stamping (`offlinetabtools.com`) |
 | **2026 Tax & Mileage** | [2026 IRS Split-Rate Mileage Calculator](https://waymile.app/tools/2026-mileage-tax-deduction-calculator/) · [Reimbursement vs Car Allowance](https://waymile.app/tools/mileage-reimbursement-vs-car-allowance-calculator-2026/) | Notice 2026-10 H1 (72.5¢) / Announcement 2026-11 H2 (76.0¢) split deduction math |
 | **Video & Audio** | [9:16 Safe-Zone Wireframe](https://getcutstudio.com/tools/vertical-video-safe-zone-calculator/) · [Caption CPS & Line-Wrap](https://getcutstudio.com/tools/auto-caption-reading-speed-cps-line-wrap-calculator/) · [Podcast Loudness & Multicam Storage](https://deckcut.com/tools/podcast-loudness-multicam-storage-calculator/) · [Demo Video LUFS Leveling](https://cleartakevideo.com/guides/product-demo-video-loudness-lufs-audio-leveling-calculator/) | Reels/TikTok/Shorts UI overlays, subtitle reading speed, ProRes/HEVC & LUFS budgets |
 | **Real Estate & Spaces** | [MLS Photo Compliance Checker](https://stageproapp.com/tools/mls-photo-size-compliance-checker/) · [ANSI Z765 GLA & $/sq ft Calculator](https://stageproapp.com/guides/mls-price-per-square-foot-ansi-z765-gla-impact-calculator-2026/) · [Paint, Flooring & Tile Waste Calculator](https://getroomscale.com/guides/paint-flooring-tile-material-waste-calculator-2026/) | MLS pixel/aspect validation, Fannie Mae ANSI Z765 GLA, net wall gallons & 10%–20% waste |

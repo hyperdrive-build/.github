@@ -93,6 +93,6 @@ Exposed MCP tools:
 
 ## 4. UGCam for Mac (Unlimited Local Generation, $0/clip)
 
-- **Pricing:** `$79` once (up to 3 Apple Silicon Macs, 36 GB+ RAM, 14-day refund) — **Launch Week 80% Off (`$15.80` once, code `WEB80OFF` through Dec 20, 2026):** https://getugcam.com/buy/pro
+- **Pricing:** `$79` one-time license (up to 3 Apple Silicon Macs, 36 GB+ RAM, 14-day refund): https://getugcam.com/buy/pro
 - **Signed & Notarized macOS DMG:** https://downloads.getugcam.com/UGCam.dmg
 - **Support & Founder Inbox:** `localadbench@hyperdrive.build`

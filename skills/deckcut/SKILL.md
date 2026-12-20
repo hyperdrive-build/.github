@@ -1,6 +1,6 @@
 ---
 name: deckcut
-description: "Zero-install multi-cam podcast FCPXML/Premiere cut doctor, ShowStyleProfile learner, SRT clip trimmer, stdio MCP server (https://deckcut.com/cli.mjs), and offline Apple Silicon 4-cam switcher CLI (https://deckcut.com/Dec"
+description: "Zero-install multi-cam podcast FCPXML/Premiere cut doctor, ShowStyleProfile learner, SRT clip trimmer, stdio MCP server (https://deckcut.com/cli.mjs), and offline Apple Silicon 4-cam switcher CLI (https://deckcut.com/Deckcut.dmg)."
 ---
 
 # Deckcut — Zero-Install CLI & MCP Skill
@@ -43,9 +43,10 @@ Exposed MCP tools:
 - `deckcut_srt_trim` — Trim SRT/VTT captions to a clip window starting at `00:00`.
 - `deckcut_analyze_video` — Delegates full offline 4-camera video switching, 48 kHz studio voice cleanup, and highlight ranking to `/Applications/Deckcut.app/Contents/Resources/clip-local`.
 
-## 3. Native Apple Silicon Video Engine (`Deckcut.app`)
+## 3. Native Apple Silicon Video Engine (`Deckcut.app`) & Free Browser Tools
 - Download notarized Mac app (`8.4 MB`, macOS 15+ Apple Silicon): `https://deckcut.com/Deckcut.dmg`
-- Launch offer (80% off one-time license — `$15.80` Indie / `$29.80` Studio Pro): `https://deckcut.com/deal`
+- One-time Mac licenses (`$79` Indie Creator / `$149` Studio Pro): `https://deckcut.com/pricing/`
+- Free browser tools (zero login, zero upload): [Multi-Cam Cut Doctor](https://deckcut.com/tools/multicam-cut-doctor/) · [Podcast Loudness & Multicam Storage Calculator](https://deckcut.com/tools/podcast-loudness-multicam-storage-calculator/) · [Compare vs Descript, OpusClip, Premiere & DaVinci](https://deckcut.com/compare/)
 - Native binary commands:
   - `/Applications/Deckcut.app/Contents/Resources/clip-local analyze ./cam1.mp4 ./cam2.mp4 ./cam3.mp4 ./cam4.mp4 --style ./show-style.json --out ./ep-next/ --json`
   - `/Applications/Deckcut.app/Contents/Resources/clip-local learn-style ./approved.fcpxml --out ./show-style.json --json`

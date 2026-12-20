@@ -67,6 +67,7 @@ claude mcp add statements-csv -- node statements-cli.mjs --mcp
 - [Fix QuickBooks Online PDF Upload Not Working](https://statementspdf.com/fixes/quickbooks-online-pdf-upload-not-working/) — local PDF-to-`.qbo`/CSV rescue when QBO's native PDF importer fails, stalls on scans, or drops rows.
 - [Fix QuickBooks Online CSV Import Errors](https://statementspdf.com/fixes/quickbooks-online-csv-import-error/) — exact fixer for QBO 3-column/4-column upload errors & date formatting.
 - [Fix Flipped Debit/Credit Signs in QuickBooks](https://statementspdf.com/fixes/quickbooks-bank-statement-flipped-signs/) — 1-click credit-card positive/negative amount inverter for QBO.
+- [Bank Statement to QuickBooks (.qbo) Converter Guide](https://statementspdf.com/bank-statement-to-quickbooks/) — local zero-upload `.qbo` Web Connect & CSV conversion for 55+ US, UK, Canadian, and international banks (`/banks/pnc/`, `/banks/barclays/`, `/banks/chase/`, `/banks/td-bank/`).
 - [Subscription & Double-Charge Audit](https://statementspdf.com/tools/subscription-audit/) — detects recurring charges, annual cost, and duplicate charges from any bank CSV.
 - [Companion SMB Legal Tool — ClauseDoc](https://clausedoc.com/?ref=statements) — zero-upload local review & Word Track Changes for commercial leases, MSAs, and NDAs.
 
@@ -77,10 +78,10 @@ claude mcp add statements-csv -- node statements-cli.mjs --mcp
 
 ## Pricing
 - **Free:** 1 complete statement export per day free (up to 5 pages, every row, CSV or Excel, zero sign-up). Unlimited batch exports, QuickBooks & CPA workbooks require a pass.
-- **30-Day Pass ($5.80):** Every statement and format, web and Mac app, for 30 days. One payment, for a one‑off job.
-- **Pro ($7.80/mo):** For bookkeepers: the web app, the Mac app for scanned statements and whole folders, and a connector that lets an AI assistant like Claude read and check statements for you. On 5 devices, month to month.
-- **Firm Lifetime ($29.80):** Everything in Pro, forever, on 10 devices. One payment; only 150 will be sold.
-- **Launch Offer Shortlink:** https://statementspdf.com/deal
+- **30-Day Pass ($29):** Every statement and format, web and Mac app, for 30 days. One payment, for a one‑off job.
+- **Pro ($39/mo):** For bookkeepers: the web app, the Mac app for scanned statements and whole folders, and a connector that lets an AI assistant like Claude read and check statements for you. On 5 devices, month to month.
+- **Firm Lifetime ($149):** Everything in Pro, forever, on 10 devices. One payment; only 150 will be sold.
+- **Pricing:** https://statementspdf.com/#pricing
 
 ## Spanish Bank Converters (LatAm & Spain — Zero Upload)
 - [BBVA México (México · estado de cuenta)](https://statementspdf.com/es/bancos/bbva-mexico/)

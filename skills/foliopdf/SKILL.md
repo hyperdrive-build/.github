@@ -60,7 +60,9 @@ claude mcp add foliopdf-local -- node ~/.local/bin/foliopdf.mjs mcp
 ## Browser Utilities & Native iOS/iPadOS App
 
 - **Free Offline Book Shadow Remover & Case Study:** https://getfoliopdf.com/tools/flatten-book-page/
+- **Free PDF Scan DPI & Multi-Page Book File-Size Estimator (150–600 DPI):** https://getfoliopdf.com/tools/pdf-scan-dpi-size-estimator/
 - **Free Offline 2-Page Spread Splitter (LTR / RTL):** https://getfoliopdf.com/workflows/split-book-pages/
-- **Honest vFlat Scan Comparison:** https://getfoliopdf.com/compare/foliopdf-vs-vflat/
+- **Offline PDF Form Signing Workflow:** https://getfoliopdf.com/workflows/offline-pdf-form-signing/
+- **Scanner Comparisons (vFlat, CamScanner, Adobe Scan, Microsoft Lens, Genius Scan, Scanner Pro):** https://getfoliopdf.com/compare/
 - **FolioPDF for iPhone & iPad (App Store):** https://apps.apple.com/app/id6843590176?pt=126411898&ct=mcp-skill&mt=8 — adds on-device 7.2 MB CoreML 3D curved-book flattening, Metal shadow erasure, native Apple Vision OCR, 1-tap Split 2-Page Spread (LTR/RTL), and tap-to-fill AcroForm signing (unlimited free standard scans & exports forever; 0 bytes uploaded).
 - **Contact:** `foliopdf@hyperdrive.build`

@@ -83,6 +83,9 @@ node ~/.local/bin/visitdraft-cli.mjs roi --competitor scribblevet --seats 3 --vi
 
 - **Browser Verifier (100% client-side, zero upload):** `https://visitdraft.com/tools/note-checker/`
 - **Cloud Scribe Cost & Privacy Calculator:** `https://visitdraft.com/tools/scribe-cost-calculator/`
+- **2026 CPT E/M Time vs MDM Billing Calculator (99202–99215 & wRVU):** `https://visitdraft.com/guides/cpt-em-time-vs-mdm-billing-calculator-2026/`
+- **51-State Patient Recording Consent Finder:** `https://visitdraft.com/guides/patient-recording-consent-states-2026/`
+- **Offline vs 21 Cloud AI Scribe Comparisons:** `https://visitdraft.com/compare/offline-ai-scribe-alternatives/`
 - **Native Apple App (iPhone, iPad & Mac — Airplane Mode):** Unlimited free offline visits, standard SOAP/DAP/BIRP drafting, audio-linked citations, safety checks, and 1-tap EHR copy (`$0` forever). Optional VisitDraft Pro (`$149.99/yr` with 7-day free trial or `$19.99/mo`) unlocks unlimited 3-note personal style templates and Care Sheet PDF exports: `https://visitdraft.com/go`
 - **Clinical Contact & Inquiries:** `localscribe@hyperdrive.build`
 - **Disclaimer:** VisitDraft is a clinical documentation verification and drafting aid, not a medical device or clinical decision substitute. Clinicians must review and verify every chart and dosage before signing.

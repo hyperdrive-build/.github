@@ -115,6 +115,9 @@ Add this entry to `~/.claude.json`, `.cursor/mcp.json`, or Claude Desktop `claud
 
 ---
 
-## 3. Capture Photos & Dictate Offline on Site
+## 3. Free Browser Tools & Offline iPhone/iPad App
 
-Use **Punchwalk for iPhone & iPad** for one-thumb jobsite walks, hold-to-talk dictation, bold red photo markup, and automatic 200-photo → 10 MB email compression with no signal: `https://getpunchwalk.com/go?src=cli_mcp`.
+- **Free Punch-List PDF Generator (zero upload):** `https://getpunchwalk.com/tools/punch-list-pdf-generator/`
+- **Free Punch-List Photo Compression & Email Size Calculator (10/20/25 MB caps):** `https://getpunchwalk.com/tools/punch-list-photo-size-calculator/`
+- **Field Guides & Comparisons (Procore, Autodesk Build, Bluebeam, Raken, Buildertrend, Fieldwire):** `https://getpunchwalk.com/guides/`
+- Use **Punchwalk for iPhone & iPad** for one-thumb jobsite walks, hold-to-talk dictation, bold red photo markup, and automatic 200-photo → 10 MB email compression with no signal: `https://getpunchwalk.com/go?src=cli_mcp`.

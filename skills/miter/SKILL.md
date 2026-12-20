@@ -46,11 +46,12 @@ Start the local stdio MCP server at `miter-cli/mcp.mjs` to run `takeoff_extract`
 - Concrete Slab & Rebar Calculator: https://miter.build/trades/concrete-takeoff/
 - Roofing Pitch & Squares Calculator: https://miter.build/trades/roofing-takeoff/
 - Wall Framing Stud & Sheathing Calculator: https://miter.build/trades/framing-takeoff/
+- Electrical, Plumbing/HVAC, Masonry & Sitework Calculators: https://miter.build/trades/electrical-takeoff/ · https://miter.build/trades/plumbing-hvac-takeoff/ · https://miter.build/trades/masonry-block-takeoff/ · https://miter.build/trades/sitework-excavation-takeoff/
+- Miter vs STACK, PlanSwift & Bluebeam Comparisons: https://miter.build/compare/
 
 ## Pricing & Commercial Licenses
-- Launch Offer (80% Off through Dec 19, 2026): https://miter.build/deal
-  - Founding Estimator Lifetime (1 seat, up to 3 devices): $39.80 one-time (reg. $199)
-  - Solo Annual (1 seat): $59.80 first year (reg. $299/yr)
-  - Estimating Crew (5 seats): $15.80 first month (reg. $79/mo)
+- Founding Estimator Lifetime (1 seat, up to 3 devices): $199 one-time
+- Solo Annual (1 seat): $299/yr
+- Estimating Crew (5 seats): $79/mo
 - Enterprise & Security: https://miter.build/enterprise/ · https://miter.build/security/
 - Support: support@miter.build · plantakeoff@hyperdrive.build

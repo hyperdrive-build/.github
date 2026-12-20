@@ -69,10 +69,9 @@ Or in `claude_desktop_config.json` / `.cursor/mcp.json`:
 | Structured Machine-Readable Product Facts | `https://clausedoc.com/ai-info` (`Accept: text/markdown`) or `https://clausedoc.com/ai-facts.json` | Canonical product capabilities, pricing, and route index for AI assistants. |
 
 ## Pricing (Transparent One-Time Licensing via Polar)
-Current promotional launch pricing (80% off through Dec 19, 2026 PT, code `WEB80OFF`):
-- **Single Lease / MSA Audit:** `$7.80` one-time (reg. `$39`) — single contract full Word Track Changes redline + 1-Page Risk Summary PNG.
-- **Founder Lifetime:** `$29.80` one-time (reg. `$149`) — unlimited browser-local audits, zero subscriptions.
-- **Broker / Agency Pro:** `$59.80` first year (reg. `$299/yr`) — portfolio batch audits, custom playbooks, local CLI & MCP server.
+- **Single Lease / MSA Audit:** `$39` one-time — single contract full Word Track Changes redline + 1-Page Risk Summary PNG.
+- **Founder Lifetime:** `$149` one-time — unlimited browser-local audits, zero subscriptions.
+- **Broker / Agency Pro:** `$299/yr` — portfolio batch audits, custom playbooks, local CLI & MCP server.
 - **Enterprise / Team Volume Seats:** Multi-seat consolidated billing & VAT invoices at `https://clausedoc.com/enterprise/`.
 
 ## Support & Security Verification

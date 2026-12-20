@@ -14,7 +14,7 @@ Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for s
 | **[Miter](https://miter.build/)** | Offline Blueprint PDF Takeoff, Scale & BOM (Mac/iPad) | [Miter vs STACK Takeoff](https://miter.build/compare/miter-vs-stack-ct/) · [Electrical Takeoff](https://miter.build/trades/electrical-takeoff/) |
 | **[Deckcut](https://deckcut.com/)** | Offline Multi-Cam Podcast Switcher & 9:16 Clipper (Mac) | [Multi-Cam Cut Doctor](https://deckcut.com/tools/multicam-cut-doctor/) · [Podcast Loudness & Storage Calculator](https://deckcut.com/tools/podcast-loudness-multicam-storage-calculator/) |
 | **[VisitDraft](https://visitdraft.com/)** | Offline Clinical SOAP, DAP & BIRP Scribe (iOS/Mac) | [2026 CPT E/M Time vs MDM Calculator](https://visitdraft.com/guides/cpt-em-time-vs-mdm-billing-calculator-2026/) |
-| **[BidVoice](https://bidvoice.app/)** | Voice Estimates & Invoices for Field Contractors (iOS) | [Contractor Markup vs Margin Calculator](https://bidvoice.app/markup-margin-calculator/) |
+| **[BidVoice](https://bidvoice.app/)** | Voice Estimates & Invoices for Field Contractors (iOS) | [Contractor Markup vs Margin Calculator](https://bidvoice.app/markup-margin-calculator/) · [Flat-Rate Price Book Calculator](https://bidvoice.app/flat-rate-price-book-calculator/) |
 | **[Punchwalk](https://getpunchwalk.com/)** | Photo Punch Lists & Sign-Off PDF Reports (iOS) | [Punch-List PDF Generator](https://getpunchwalk.com/tools/punch-list-pdf-generator/) · [Photo Email Size Calculator](https://getpunchwalk.com/tools/punch-list-photo-size-calculator/) |
 
 ## Featured Launch: UGCam Slides (`npx ugcam-slides`)
@@ -125,12 +125,12 @@ All 15 servers below run locally over stdio JSON-RPC 2.0 with zero uploads and z
 
 ## Free Offline Browser Calculators & Interactive Tools (Zero Login)
 
-All 35 tools below run directly in your browser with zero account sign-up:
+All 36 tools below run directly in your browser with zero account sign-up:
 
 | Category | Tool | What It Computes |
 |---|---|---|
 | **App Store ASO** | [App Store Keyword Popularity & 100-Char Packer](https://appstoreradar.com/tools/keyword-packer/) | Search 8,171 official US Apple Search Ads popularity scores & pack Apple's 100-char keyword field with zero wasted bytes (`appstoreradar.com`) |
-| **Field Trades & Construction** | [Contractor Markup vs Margin Calculator](https://bidvoice.app/markup-margin-calculator/) · [Punch-List PDF Generator](https://getpunchwalk.com/tools/punch-list-pdf-generator/) · [Punch-List Photo Size Calculator](https://getpunchwalk.com/tools/punch-list-photo-size-calculator/) | Job-costing markup/margin math (`bidvoice.app`) + field photo punch-list PDF export & 10/20/25 MB email attachment sizing (`getpunchwalk.com`) |
+| **Field Trades & Construction** | [Contractor Markup vs Margin Calculator](https://bidvoice.app/markup-margin-calculator/) · [Flat-Rate Trade Price Book Calculator](https://bidvoice.app/flat-rate-price-book-calculator/) · [Punch-List PDF Generator](https://getpunchwalk.com/tools/punch-list-pdf-generator/) · [Punch-List Photo Size Calculator](https://getpunchwalk.com/tools/punch-list-photo-size-calculator/) | Job-costing markup/margin & 36-task Plumbing/HVAC/Electrical Good-Better-Best price book (`bidvoice.app`) + punch-list PDF export & email sizing (`getpunchwalk.com`) |
 | **Sleep & Alarms** | [Sleep Cycle Alarm Calculator](https://vekla.app/tools/sleep-alarm-calculator/) · [iOS Silent Alarm Diagnostic Check](https://vekla.app/tools/alarm-check/) · [Rotating Shift & Night-Shift Alarm Planner](https://vekla.app/tools/shift-rotation-alarm-planner/) | 90-minute sleep cycles, iPhone silent-alarm diagnostics & 14-day 3×12 / Panama `.ics` shift planner (`vekla.app`) |
 | **Audio & Languages** | [PDF-to-Clean-Audio Prep](https://getvoica.com/tools/pdf-to-clean-audio/) · [US English Pronunciation & Silent Letters Checker](https://pocketdicts.com/tools/pronunciation/) | Strip academic PDF headers/citations for narration (`getvoica.com`) & check US English silent letters, IPA & stress shifts (`pocketdicts.com`) |
 | **AI & Tech Markets** | [Live NVDA & Tech Stock Wire](https://situationnews.com/stocks/nvda) · [AI & Tech Change Digest](https://situationnews.com/digest) · [After-Hours Stock & Earnings Move Calculator](https://situationnews.com/tools/after-hours-move-calculator/) | Extended-hours quotes, zero-politics lab wire & pre-market/after-hours gap P&L + implied move math (`situationnews.com`) |

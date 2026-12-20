@@ -112,12 +112,12 @@ All 15 servers below run locally over stdio JSON-RPC 2.0 with zero uploads and z
 
 ## Free Offline Browser Calculators & Interactive Tools (Zero Login)
 
-All 29 tools below run directly in your browser with zero account sign-up:
+All 30 tools below run directly in your browser with zero account sign-up:
 
 | Category | Tool | What It Computes |
 |---|---|---|
 | **App Store ASO** | [App Store Keyword Popularity & 100-Char Packer](https://appstoreradar.com/tools/keyword-packer/) | Search 8,171 official US Apple Search Ads popularity scores & pack Apple's 100-char keyword field with zero wasted bytes (`appstoreradar.com`) |
-| **Sleep & Alarms** | [Sleep Cycle Alarm Calculator](https://vekla.app/tools/sleep-alarm-calculator/) · [iOS Silent Alarm Diagnostic Check](https://vekla.app/tools/alarm-check/) | 90-minute sleep cycle wake windows & iPhone silent-alarm / Focus-mode diagnostics (`vekla.app`) |
+| **Sleep & Alarms** | [Sleep Cycle Alarm Calculator](https://vekla.app/tools/sleep-alarm-calculator/) · [iOS Silent Alarm Diagnostic Check](https://vekla.app/tools/alarm-check/) · [Rotating Shift & Night-Shift Alarm Planner](https://vekla.app/tools/shift-rotation-alarm-planner/) | 90-minute sleep cycles, iPhone silent-alarm diagnostics & 14-day 3×12 / Panama `.ics` shift planner (`vekla.app`) |
 | **Audio & Languages** | [PDF-to-Clean-Audio Prep](https://getvoica.com/tools/pdf-to-clean-audio/) · [CJK Pronunciation & Pitch Accent Checker](https://pocketdicts.com/tools/pronunciation/) | Strip academic PDF headers/citations for narration (`getvoica.com`) & check Korean/Mandarin/Japanese pronunciation rules (`pocketdicts.com`) |
 | **AI & Tech Markets** | [Live NVDA & Tech Stock Wire](https://situationnews.com/stocks/nvda) · [AI & Tech Change Digest](https://situationnews.com/digest) | Extended-hours quotes for core AI/chip tickers & zero-politics lab/tech wire (`situationnews.com`) |
 | **PDF & Docs** | [Compress PDF Under 2 MB](https://offlinetabtools.com/tools/compress-pdf-under-2mb-offline) · [Sign PDF Offline](https://offlinetabtools.com/tools/sign-pdf-offline) | Local in-browser PDF compression & signature stamping (`offlinetabtools.com`) |

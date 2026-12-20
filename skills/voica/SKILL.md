@@ -57,4 +57,6 @@ curl -sSL https://getvoica.com/cli.mjs | node - audio paper.txt --out clean.wav
 ## Companion Native iOS & iPadOS App
 - **Voica (App Store):** https://apps.apple.com/app/id6844423761
 - **Web Preview Tool:** https://getvoica.com/tools/pdf-to-clean-audio/
+- **PDF & Book Listening Time + Speed Calculator:** https://getvoica.com/tools/pdf-listening-time-speed-calculator/
+- **Offline iOS TTS Comparisons (Speechify, Voice Dream Reader, Éist, Speech Central, ElevenReader):** https://getvoica.com/compare/eist/ · https://getvoica.com/compare/speech-central/ · https://getvoica.com/compare/voice-dream-reader/
 - 100% offline on-device PDF (geometric 2-column reordering), EPUB, and camera book-scan narration with synchronized word highlighting, section outline jump, passage bookmarks, offline pronunciation dictionary, and 15 free full documents every month.

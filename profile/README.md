@@ -184,6 +184,12 @@ brew install --cask statements lightspeak cleartake deckcut roomier gloss ugcam
 - **[Screen View](https://screenviewapp.com/)** — Fast native VNC & remote desktop client for iOS & macOS.
 - **[Gomoku Duo](https://gomokuduo.com/)** — Tabletop Five-in-a-Row with offline AI & Game Center multiplayer.
 
+## Focus-3 Engineering Guides & 2026 Honest Buyer Comparisons
+
+- **[QuickBooks OL-221 / OL-222 / Error 102 Repair & Local Bank PDF-to-QBO Guide (`Statements` + `ofx-qbo-doctor`)](https://github.com/hyperdrive-build/.github/blob/main/guides/statements-ofx-qbo-doctor.md)** — Zero-upload bank CSV/OFX repair + honest 2026 comparison vs DocuClipper, BankStatementConverter, MoneyThumb & QBO Feeds.
+- **[Offline Apple Silicon MLX Voice Dictation, Repo `vocabulary.json` & Rolling VTT Cleaner (`Lightspeak` + `lightspeak-mcp`)](https://github.com/hyperdrive-build/.github/blob/main/guides/lightspeak-mcp-offline-dictation.md)** — Streamable HTTP MCP (`https://lightspeak.dev/mcp`) + honest 2026 comparison vs Wispr Flow, Superwhisper, MacWhisper & Apple Dictation.
+- **[Playwright Trace to 60fps Auto-Zoom Demos, Retina Step Guides & Cut-Synced SRT (`ClearTake` + `cleartake-playwright`)](https://github.com/hyperdrive-build/.github/blob/main/guides/cleartake-playwright-screen-studio.md)** — Critically-damped `k=210, c=29` spring camera + honest 2026 comparison vs Screen Studio, Scribe, Guidde, Loom & Kap.
+
 ## Open-Source Packages & Taps
 
 - [`hyperdrive-build/situation-mcp`](https://github.com/hyperdrive-build/situation-mcp) — Official MCP server (`build.hyperdrive/situation`).

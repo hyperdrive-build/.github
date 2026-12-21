@@ -1,8 +1,22 @@
 # Hyperdrive
 
-[![UGCam Slides · npx ugcam-slides](https://img.shields.io/badge/UGCam%20Slides-npx%20ugcam--slides-111111?style=flat&logo=tiktok&logoColor=white)](https://getugcam.com/slides/?utm_source=github&utm_medium=readme_badge&utm_campaign=ugcam_slides) [![Official MCP Registry · 39 Servers](https://img.shields.io/badge/Official%20MCP%20Registry-39%20Live%20Servers-0f766e?style=flat)](https://registry.modelcontextprotocol.io/v0/servers?search=hyperdrive-build) [![skills.sh · 46 Agent Skills](https://img.shields.io/badge/skills.sh-46%20Agent%20Skills-1d4ed8?style=flat)](https://github.com/hyperdrive-build/.github#agent-skills-skillssh--46-installable-skills)
+[![7-Day Free Early Access · Ends Dec 27](https://img.shields.io/badge/Free%20Mac%20DMG%20Early%20Access-Ends%20Dec%2027%20PST-059669?style=flat)](https://hyperdrive.build/free-today) [![UGCam Slides · npx ugcam-slides](https://img.shields.io/badge/UGCam%20Slides-npx%20ugcam--slides-111111?style=flat&logo=tiktok&logoColor=white)](https://getugcam.com/slides/?utm_source=github&utm_medium=readme_badge&utm_campaign=ugcam_slides) [![Official MCP Registry · 39 Servers](https://img.shields.io/badge/Official%20MCP%20Registry-39%20Live%20Servers-0f766e?style=flat)](https://registry.modelcontextprotocol.io/v0/servers?search=hyperdrive-build) [![skills.sh · 46 Agent Skills](https://img.shields.io/badge/skills.sh-46%20Agent%20Skills-1d4ed8?style=flat)](https://github.com/hyperdrive-build/.github#agent-skills-skillssh--46-installable-skills)
 
 Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for speed, privacy, and deterministic accuracy — **[hyperdrive.build](https://hyperdrive.build/)**.
+
+
+## 7-Day Free Mac DMG & Free Web Early Access (Ends Sun Dec 27, 2026 · 23:59 PST)
+
+Try our local-first Apple Silicon Mac apps and zero-upload browser tools free through **Sun Dec 27, 2026 at 23:59 PST** — zero account, zero card wall, zero cloud upload. See all live offers at **[hyperdrive.build/free-today](https://hyperdrive.build/free-today)**.
+
+| App | What It Does | Try Free / Install |
+|---|---|---|
+| **[Statements](https://statementspdf.com/)** | Zero-upload Bank Statement PDF to reconciled Excel, CSV & QuickBooks `.qbo` | [Free Web + Mac DMG](https://statementspdf.com/) · [CSV to QBO](https://statementspdf.com/tools/csv-to-qbo/) · `brew install --cask hyperdrive-build/tap/statements` |
+| **[Lightspeak](https://lightspeak.dev/)** | 100% local Apple Silicon MLX voice dictation + custom vocabulary (`$99` once / `$39/yr`) | [Free Mac DMG](https://lightspeak.dev/) · `brew install --cask hyperdrive-build/tap/lightspeak` |
+| **[ClearTake](https://cleartakevideo.com/)** | Native Apple Silicon auto-zoom screen studio, Studio Voice & Retina guides (`$79` once) | [Free Mac DMG](https://cleartakevideo.com/) · `brew install --cask hyperdrive-build/tap/cleartake` |
+| **[Deckcut](https://deckcut.com/)** | Offline multi-cam podcast switcher, 9:16 clipper & FCPXML/Premiere Cut Doctor (`$79` once) | [Free Mac DMG](https://deckcut.com/) · [Cut Doctor](https://deckcut.com/tools/multicam-cut-doctor/) · `brew install --cask hyperdrive-build/tap/deckcut` |
+| **[Roomier](https://useroomier.com/)** | Decode macOS System Data, local AI models & Xcode bloat (`1.76 MB`, `$19` once) | [Free Mac DMG](https://useroomier.com/) · `brew install --cask hyperdrive-build/tap/roomier` |
+| **[ClauseDoc](https://clausedoc.com/)** · **[Miter](https://miter.build/)** · **[App Store Radar](https://appstoreradar.com/)** | Local Commercial Lease Auditor · Offline Blueprint Takeoff · Live US ASO Keyword Index | [ClauseDoc](https://clausedoc.com/) · [Miter](https://miter.build/) · [Keyword Packer](https://appstoreradar.com/tools/keyword-packer/) |
 
 ## Flagship Products (Local-First Core Suite)
 
@@ -148,7 +162,7 @@ All 39 tools below run directly in your browser with zero account sign-up:
 
 ```bash
 brew tap hyperdrive-build/tap
-brew install --cask deckcut lightspeak statements gloss ugcam cleartake
+brew install --cask statements lightspeak cleartake deckcut roomier gloss ugcam
 ```
 
 - **[Deckcut](https://deckcut.com/)** — Offline Apple Silicon multi-cam podcast switcher & 9:16 clipper + free browser [Multi-Cam Cut Doctor](https://deckcut.com/tools/multicam-cut-doctor/).
@@ -157,6 +171,7 @@ brew install --cask deckcut lightspeak statements gloss ugcam cleartake
 - **[UGCam](https://getugcam.com/)** — Local Apple Silicon UGC ad hook studio + free browser [3-Hook A/B Tester](https://getugcam.com/tools/hook-ab-test/).
 - **[Lightspeak](https://lightspeak.dev/)** — 100% local Apple Silicon push-to-talk voice dictation powered by MLX + free [Terminology Challenge](https://lightspeak.dev/tools/terminology-challenge) + Official MCP (`build.hyperdrive/lightspeak`).
 - **[Statements](https://statementspdf.com/)** — Zero-upload bank statement PDF to reconciled Excel, CSV & QuickBooks (`.qbo`) converter.
+- **[Roomier](https://useroomier.com/)** — Decode macOS System Data, local AI models & Xcode bloat locally (`1.76 MB` DMG + `roomier` CLI, `$19` once).
 
 ## Native iOS & Web Utilities
 
@@ -172,4 +187,4 @@ brew install --cask deckcut lightspeak statements gloss ugcam cleartake
 - [`hyperdrive-build/situation-mcp`](https://github.com/hyperdrive-build/situation-mcp) — Official MCP server (`build.hyperdrive/situation`).
 - [`hyperdrive-build/radar-mcp`](https://github.com/hyperdrive-build/radar-mcp) — Official MCP server (`build.hyperdrive/radar`).
 - [`hyperdrive-build/offlinetabtools-mcp`](https://github.com/hyperdrive-build/offlinetabtools-mcp) — Official MCP server (`build.hyperdrive/offlinetabtools`).
-- [`hyperdrive-build/homebrew-tap`](https://github.com/hyperdrive-build/homebrew-tap) — Official Homebrew Cask tap (`deckcut`, `lightspeak`, `statements`, `gloss`, `ugcam`, `cleartake`).
+- [`hyperdrive-build/homebrew-tap`](https://github.com/hyperdrive-build/homebrew-tap) — Official Homebrew Cask tap (`statements`, `lightspeak`, `cleartake`, `deckcut`, `roomier`, `gloss`, `ugcam`).

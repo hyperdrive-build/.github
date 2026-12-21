@@ -1,6 +1,6 @@
 # Hyperdrive
 
-[![7-Day Free Early Access · Ends Dec 27](https://img.shields.io/badge/Free%20Mac%20DMG%20Early%20Access-Ends%20Dec%2027%20PST-059669?style=flat)](https://hyperdrive.build/free-today) [![UGCam Slides · npx ugcam-slides](https://img.shields.io/badge/UGCam%20Slides-npx%20ugcam--slides-111111?style=flat&logo=tiktok&logoColor=white)](https://getugcam.com/slides/?utm_source=github&utm_medium=readme_badge&utm_campaign=ugcam_slides) [![Official MCP Registry · 39 Servers](https://img.shields.io/badge/Official%20MCP%20Registry-39%20Live%20Servers-0f766e?style=flat)](https://registry.modelcontextprotocol.io/v0/servers?search=hyperdrive-build) [![skills.sh · 46 Agent Skills](https://img.shields.io/badge/skills.sh-46%20Agent%20Skills-1d4ed8?style=flat)](https://github.com/hyperdrive-build/.github#agent-skills-skillssh--46-installable-skills)
+[![7-Day Free Early Access · Ends Dec 27](https://img.shields.io/badge/Free%20Mac%20DMG%20Early%20Access-Ends%20Dec%2027%20PST-059669?style=flat)](https://hyperdrive.build/free-today) [![Homebrew Tap · 7 Mac Casks](https://img.shields.io/badge/Homebrew%20Tap-7%20Apple%20Silicon%20Casks-111111?style=flat&logo=homebrew&logoColor=white)](https://github.com/hyperdrive-build/homebrew-tap) [![Official MCP Registry · 39 Servers](https://img.shields.io/badge/Official%20MCP%20Registry-39%20Live%20Servers-0f766e?style=flat)](https://registry.modelcontextprotocol.io/v0/servers?search=hyperdrive-build) [![skills.sh · 46 Agent Skills](https://img.shields.io/badge/skills.sh-46%20Agent%20Skills-1d4ed8?style=flat)](https://github.com/hyperdrive-build/.github#agent-skills-skillssh--46-installable-skills)
 
 Local-first Apple Silicon, iOS, and zero-upload WebAssembly software built for speed, privacy, and deterministic accuracy — **[hyperdrive.build](https://hyperdrive.build/)**.
 
@@ -31,15 +31,20 @@ Try our local-first Apple Silicon Mac apps and zero-upload browser tools free th
 | **[BidVoice](https://bidvoice.app/)** | Voice Estimates & Invoices for Field Contractors (iOS) | [Contractor Markup vs Margin Calculator](https://bidvoice.app/markup-margin-calculator/) · [Flat-Rate Price Book Calculator](https://bidvoice.app/flat-rate-price-book-calculator/) |
 | **[Punchwalk](https://getpunchwalk.com/)** | Photo Punch Lists & Sign-Off PDF Reports (iOS) | [Punch-List PDF Generator](https://getpunchwalk.com/tools/punch-list-pdf-generator/) · [Photo Email Size Calculator](https://getpunchwalk.com/tools/punch-list-photo-size-calculator/) |
 
-## Featured Launch: UGCam Slides (`npx ugcam-slides`)
+## Local-First vs Cloud SaaS: Honest 2026 Buyer Comparison
 
-Turn a product pitch or App Store URL into 1080×1920 photo carousels for TikTok Photo Mode & Instagram Reels locally — free browser studio at **[getugcam.com/slides/](https://getugcam.com/slides/?utm_source=github&utm_medium=org_profile&utm_campaign=ugcam_slides)**, zero-auth Streamable HTTP MCP (`io.github.hyperdrive-build/ugcam-slides`), or local stdio MCP:
+If you need bank statement PDF-to-QBO conversion, Apple Silicon offline voice dictation, auto-zoom Mac screen recording, macOS developer cache cleanup, or App Store review intelligence without uploading private files or paying recurring subscriptions, Hyperdrive apps run 100% locally on Apple Silicon and in the browser with one-time or transparent pricing.
 
-```bash
-claude mcp add --transport http ugcam-slides https://getugcam.com/mcp
-npx -y ugcam-slides mcp
-npx skills add hyperdrive-build/.github --skill ugcam-slides
-```
+| Category | Hyperdrive Local-First App | Typical Cloud / Subscription Alternative | 3-Year Cost Difference | Free Local Entry Point |
+|---|---|---|---|---|
+| **Bank Statement PDF -> QBO / CSV** | **[Statements](https://statementspdf.com/)** (0 bytes uploaded, penny balance check, `$29` 30-day pass / `$39/mo` Pro / `$149` Firm) | DocuClipper / BankStatementConverter (cloud upload, recurring page credits) | Pay once per busy season vs recurring monthly credits | [Free Browser CSV-to-QBO](https://statementspdf.com/tools/csv-to-qbo/) · `brew install --cask hyperdrive-build/tap/statements` |
+| **Apple Silicon Offline Dictation** | **[Lightspeak](https://lightspeak.dev/)** (`21.9 MB` MLX local ASR, custom vocab, CLI + MCP, `$99` Lifetime 2 Macs / `$39/yr`) | Wispr Flow (`$180/yr` cloud) / Superwhisper (`$249` Lifetime) | **`$99` vs `$540`** (3-yr Wispr Flow) | [Free 7-Day Mac DMG](https://lightspeak.dev/) · `brew install --cask hyperdrive-build/tap/lightspeak` |
+| **Auto-Zoom Mac Screen Studio** | **[ClearTake](https://cleartakevideo.com/)** (60fps spring zoom, Studio Voice, pause cuts, `$79` Indie / `$149` Pro once) | Screen Studio (`$29/mo` or `$108/yr`) / Loom (`$24/mo`) | **`$79–$149` vs `$324–$1,044`** | [Free 7-Day Mac DMG](https://cleartakevideo.com/) · `brew install --cask hyperdrive-build/tap/cleartake` |
+| **macOS System Data & Dev Cache Cleaner** | **[Roomier](https://useroomier.com/)** (Xcode/Docker/AI-cache scanner + `roomier` CLI, `$19` once) | CleanMyMac (annual subscription) / DaisyDisk (manual treemap) | **`$19` once** vs annual subscription | [Free 7-Day Mac DMG](https://useroomier.com/) · `brew install --cask hyperdrive-build/tap/roomier` |
+| **US App Store Review & ASO Intel** | **[App Store Radar](https://appstoreradar.com/)** (1–2★ meltdown index + 8,171 Apple Ads terms + live MCP, `$49` Pro) | Sensor Tower / Appfigures (enterprise monthly plans) | Indie one-time Pro + free MCP vs enterprise SaaS | [Free ASO Keyword Packer](https://appstoreradar.com/tools/keyword-packer/) · `https://appstoreradar.com/mcp` |
+
+- **Pick cloud incumbents if** you require multi-seat cloud dashboards, cross-platform Windows/web team workspaces, or hosted viewer-comment links and your compliance policy allows uploading client files or microphone audio.
+- **Pick Hyperdrive if** you work on Apple Silicon Macs or iOS, require **zero cloud uploads** for client PDFs/audio/code, want native CLIs and Streamable-HTTP MCP servers out of the box, and prefer predictable pay-once pricing.
 
 ## Agent Skills (`skills.sh` — 46 Installable Skills)
 
@@ -92,8 +97,6 @@ All 35 zero-auth Streamable HTTP MCP servers below are live on the Official MCP 
 | **Gomoku Duo** — Compute strong 15x15 Gomoku moves, analyze board tactics, and fetch daily Renju puzzles via MCP. | `io.github.hyperdrive-build/gomoku-duo` | `https://gomokuduo.com/mcp` | 4 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/gomoku-duo) |
 | **Halvi** — Browse 35mm film stocks, get lighting-matched recommendations, and build shareable film recipes. | `io.github.hyperdrive-build/halvi` | `https://halvicam.com/mcp` | 6 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/halvi) |
 | **HeirloomScan** — Calculate archival scan DPI specs, diagnose print degradation, and compute C-41 negative recipes. | `io.github.hyperdrive-build/heirloomscan` | `https://heirloomscan.com/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/heirloomscan) |
-| **HyperRun** — Fetch clean Markdown, map sites, and run batch structured web extraction at the edge via MCP. | `io.github.hyperdrive-build/hyperrun` | `https://hyperrun.dev/mcp` | 12 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/hyperrun) |
-| **LoopOS** — Query crash triage signals, extract structured web data, and monitor App Store complaints via MCP. | `io.github.hyperdrive-build/loopos` | `https://useloopos.com/mcp` | 10 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/loopos) |
 | **LoupeMark** — Verify antique silver hallmarks, look up date letters, and calculate eBay resale margins via MCP. | `io.github.hyperdrive-build/loupemark` | `https://loupemark.com/mcp` | 6 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/loupemark) |
 | **Miter** — Parse architectural/metric blueprint scales, calculate takeoff quantities, and audit bid revisions. | `io.github.hyperdrive-build/miter` | `https://miter.build/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/miter) |
 | **PackShot** — Audit product images against Amazon, Shopify, and marketplace photo rules in batch via MCP. | `io.github.hyperdrive-build/packshot` | `https://usepackshot.com/mcp` | 5 | [Docs](https://github.com/hyperdrive-build/.github/tree/main/mcp/servers/packshot) |
@@ -154,7 +157,7 @@ All 39 tools below run directly in your browser with zero account sign-up:
 | **Real Estate & Spaces** | [MLS Photo Compliance Checker](https://stageproapp.com/tools/mls-photo-size-compliance-checker/) · [ANSI Z765 GLA & $/sq ft Calculator](https://stageproapp.com/guides/mls-price-per-square-foot-ansi-z765-gla-impact-calculator-2026/) · [Paint, Flooring & Tile Waste Calculator](https://getroomscale.com/guides/paint-flooring-tile-material-waste-calculator-2026/) | MLS pixel/aspect validation, Fannie Mae ANSI Z765 GLA, net wall gallons & 10%–20% waste |
 | **Clinical & Compliance** | [2026 CPT E/M Time vs MDM Calculator](https://visitdraft.com/guides/cpt-em-time-vs-mdm-billing-calculator-2026/) · [51-State Patient Recording Consent Finder](https://visitdraft.com/guides/patient-recording-consent-states-2026/) | AMA/CMS 99202–99215 wRVU coding & state-by-state clinical recording consent rules |
 | **Marine & Navigation** | [Tide Rule of Twelfths Calculator](https://chartzero.app/tools/tide-rule-of-twelfths-calculator/) · [Course-to-Steer Current Triangle](https://chartzero.app/tools/course-to-steer-current-calculator/) | Tidal height interpolation & live SVG vector current-drift solver |
-| **Film & Photography** | [35mm Film Cost Calculator](https://halvicam.com/tools/35mm-film-cost-calculator/) · [Sunny 16 Exposure Calculator](https://halvicam.com/tools/sunny-16-exposure-calculator/) | Roll + lab/scan break-even math & daylight exposure reciprocity |
+| **Film & Photography** | [Film Border Generator](https://halvicam.com/tools/film-border-generator/) · [Halvi Film Lab](https://halvicam.com/lab/) | Authentic 35mm/120 film frames & live film stock previews |
 | **Precious Metals & Antiques** | [Gold Karat Hallmark & Melt Calculator](https://loupemark.com/gold-karat-hallmark-calculator/) · [Weighted Sterling Silver Calculator](https://loupemark.com/weighted-sterling-silver-value-calculator/) | Exact BigInt troy g/dwt/ozt 9K–24K gold & 7%–15% weighted sterling foil melt payout |
 | **Golf & Baking & Remote Mac** | [2026 USGA WHS Course Handicap](https://getswinglab.com/guides/golf-handicap-index-course-handicap-calculator-2026/) · [Sourdough Baker's % & Hydration](https://chefshelf.app/guides/sourdough-bakers-percentage-hydration-yeast-converter-2026/) · [VNC Latency & Bandwidth](https://screenviewapp.com/tools/vnc-latency-bandwidth-calculator/) | USGA WHS 18/9-hole handicap, sourdough hydration/yeast scaling, remote Mac bitrate |
 
@@ -179,7 +182,6 @@ brew install --cask statements lightspeak cleartake deckcut roomier gloss ugcam
 - **[PocketDicts](https://pocketdicts.com/)** — Offline Japanese, Chinese, Korean, and English dictionaries with pitch accent & camera OCR.
 - **[Tuck](https://tuckvideo.com/)** — On-device hardware-accelerated video compressor for iPhone & Mac.
 - **[Screen View](https://screenviewapp.com/)** — Fast native VNC & remote desktop client for iOS & macOS.
-- **[PassFast](https://getpassfast.com/)** — FAA Part 107 drone exam readiness + live METAR/TAF legality decoder.
 - **[Gomoku Duo](https://gomokuduo.com/)** — Tabletop Five-in-a-Row with offline AI & Game Center multiplayer.
 
 ## Open-Source Packages & Taps
